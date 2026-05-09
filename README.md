@@ -1,8 +1,8 @@
 # ClawHQ MCP Server
 
-> Connect any [Model Context Protocol](https://modelcontextprotocol.io/) client — Claude Desktop, Cursor, Windsurf, or your own custom client — to your [ClawHQ](https://clawhq.dev) Super Memory.
+> Connect any [Model Context Protocol](https://modelcontextprotocol.io/) client — Claude Desktop, Cursor, Windsurf, or your own custom client — to your [ClawHQ](https://clawhq.dev) Hivemind.
 
-Super Memory is a cross-agent shared knowledge layer. Anything one ClawHQ agent learns becomes available to your other agents, your IDE, and any MCP-capable assistant — without copy-pasting context between tools.
+Hivemind is a cross-agent shared knowledge layer. Anything one ClawHQ agent learns becomes available to your other agents, your IDE, and any MCP-capable assistant — without copy-pasting context between tools.
 
 ## What this server gives you
 
@@ -10,7 +10,7 @@ Once connected, your MCP client can use these tools:
 
 | Tool | Scope required | What it does |
 |---|---|---|
-| `super_memory_search` | `read` | Semantic search across your Super Memory entries — finds the most relevant context for any query. |
+| `super_memory_search` | `read` | Semantic search across your Hivemind entries — finds the most relevant context for any query. |
 | `super_memory_list` | `read` | List entries by tag or recency. Useful for browsing what's stored. |
 | `super_memory_write` | `write` | Store a new entry. Tag it with topics so future searches surface it. |
 | `super_memory_delete` | `full` | Permanently remove an entry. |
@@ -82,7 +82,7 @@ Or — using the Streamable-HTTP transport directly (recommended for production)
 
 Quit + relaunch. You should see `clawhq` appear in Claude's MCP indicator. Try asking:
 
-> "Search my Super Memory for anything about API key rotation."
+> "Search my Hivemind for anything about API key rotation."
 
 If Claude responds with results from your stored entries, you're connected.
 
@@ -156,9 +156,9 @@ If you suspect a key is compromised, revoke it via the dashboard. There's no rec
 
 ## Privacy
 
-Super Memory stores only what you explicitly write to it (or what you've explicitly enabled writes for via in-app settings). There is no implicit collection from your other tools.
+Hivemind stores only what you explicitly write to it (or what you've explicitly enabled writes for via in-app settings). There is no implicit collection from your other tools.
 
-If your ClawHQ user has Super Memory disabled (the kill switch in [/settings/super-memory](https://clawhq.dev/settings)), MCP calls return an empty result set rather than leaking entries from other tenants. Disabled means disabled.
+If your ClawHQ user has Hivemind disabled (the kill switch in [/settings/super-memory](https://clawhq.dev/settings)), MCP calls return an empty result set rather than leaking entries from other tenants. Disabled means disabled.
 
 ## Pricing
 
