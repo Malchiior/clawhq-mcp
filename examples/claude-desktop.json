@@ -1,0 +1,19 @@
+{
+  "_comment_1": "Drop this into your Claude Desktop config file:",
+  "_comment_2": "  macOS:   ~/Library/Application Support/Claude/claude_desktop_config.json",
+  "_comment_3": "  Windows: %APPDATA%\\Claude\\claude_desktop_config.json",
+  "_comment_4": "Replace clhq_mcp_REPLACE_ME with your actual key from clawhq.dev/settings → API Keys.",
+  "_comment_5": "If you already have other mcpServers entries, merge — don't overwrite.",
+
+  "mcpServers": {
+    "clawhq": {
+      "transport": {
+        "type": "streamable-http",
+        "url": "https://clawhq-api-production-f6d7.up.railway.app/api/mcp",
+        "headers": {
+          "Authorization": "Bearer clhq_mcp_REPLACE_ME"
+        }
+      }
+    }
+  }
+}

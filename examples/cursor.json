@@ -1,0 +1,13 @@
+{
+  "_comment_1": "Cursor MCP config — Settings → MCP → Add New Server, or paste in ~/.cursor/mcp.json",
+  "_comment_2": "Replace clhq_mcp_REPLACE_ME with your actual key from clawhq.dev/settings → API Keys.",
+
+  "mcpServers": {
+    "clawhq": {
+      "url": "https://clawhq-api-production-f6d7.up.railway.app/api/mcp",
+      "headers": {
+        "Authorization": "Bearer clhq_mcp_REPLACE_ME"
+      }
+    }
+  }
+}
