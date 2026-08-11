@@ -1,6 +1,6 @@
 # ClawHQ MCP Server
 
-> Connect any [Model Context Protocol](https://modelcontextprotocol.io/) client — Claude Desktop, Cursor, Windsurf, or your own custom client — to your [ClawHQ](https://clawhq.dev) Hivemind.
+> Connect any [Model Context Protocol](https://modelcontextprotocol.io/) client — Claude Desktop, Cursor, Windsurf, or your own custom client — to your [AnyAIAgent](https://www.anyaiagent.xyz) Hivemind.
 
 Hivemind is a cross-agent shared knowledge layer. Anything one ClawHQ agent learns becomes available to your other agents, your IDE, and any MCP-capable assistant — without copy-pasting context between tools.
 
@@ -21,7 +21,7 @@ Each API key has a scope (`read`, `write`, or `full`) and an expiry, set when yo
 
 ### 1. Get an API key
 
-1. Go to [clawhq.dev/settings](https://clawhq.dev/settings) → **API Keys** tab
+1. Go to [www.anyaiagent.xyz/settings](https://www.anyaiagent.xyz/settings) → **API Keys** tab
 2. Click **Create MCP key**
 3. Pick a scope (`read` for Claude, `write` if you want Claude to save things to memory)
 4. **Copy the key immediately** — it's shown only once and starts with `clhq_mcp_`
@@ -148,7 +148,7 @@ Remove an entry permanently. Requires `full` scope.
 
 - **Keys never leave your environment.** The plaintext `clhq_mcp_*` token is shown to you exactly once at creation; ClawHQ stores only `SHA-256(plaintext)` server-side. We literally cannot retrieve your key.
 - **Scope-based access.** A `read`-only key cannot write or delete. A `write` key cannot delete. The `full` scope is required for destructive ops.
-- **Per-call audit log.** Every tool call records `(keyId, tool, outcome, ip, user_agent, duration)` on the server. View your audit trail at [clawhq.dev/settings → API Keys → key audit panel](https://clawhq.dev/settings).
+- **Per-call audit log.** Every tool call records `(keyId, tool, outcome, ip, user_agent, duration)` on the server. View your audit trail at [www.anyaiagent.xyz/settings → API Keys → key audit panel](https://www.anyaiagent.xyz/settings).
 - **Revocation is instant.** Deleting a key from the dashboard immediately denies all in-flight and future calls using it.
 - **Plan-based rate limits + entry caps.** Free plans have lower entry caps than paid plans; quotas live on your account, not on the key.
 
@@ -158,7 +158,7 @@ If you suspect a key is compromised, revoke it via the dashboard. There's no rec
 
 Hivemind stores only what you explicitly write to it (or what you've explicitly enabled writes for via in-app settings). There is no implicit collection from your other tools.
 
-If your ClawHQ user has Hivemind disabled (the kill switch in [/settings/super-memory](https://clawhq.dev/settings)), MCP calls return an empty result set rather than leaking entries from other tenants. Disabled means disabled.
+If your AnyAIAgent user has Hivemind disabled (the kill switch in [/settings/super-memory](https://www.anyaiagent.xyz/settings)), MCP calls return an empty result set rather than leaking entries from other tenants. Disabled means disabled.
 
 ## Pricing
 
@@ -172,7 +172,7 @@ Free for read access. Write quotas scale with your ClawHQ plan:
 | Business | 50,000 | 50 |
 | Enterprise | 1,000,000 | unlimited |
 
-See [clawhq.dev/pricing](https://clawhq.dev/pricing) for the full plan matrix.
+See [www.anyaiagent.xyz/pricing](https://www.anyaiagent.xyz/pricing) for the full plan matrix.
 
 ## Reporting issues
 
@@ -186,7 +186,7 @@ This README and the example configs are open source. The MCP server implementati
 
 ## Links
 
-- [clawhq.dev](https://clawhq.dev) — main platform
-- [clawhq.dev/marketplace](https://clawhq.dev/marketplace) — 700+ pre-built AI agents
+- [www.anyaiagent.xyz](https://www.anyaiagent.xyz) — main platform
+- [www.anyaiagent.xyz/marketplace](https://www.anyaiagent.xyz/marketplace) — 700+ pre-built AI agents
 - [clawhq.dev/docs](https://clawhq.dev/docs) — full documentation
 - [Model Context Protocol spec](https://modelcontextprotocol.io/) — the open standard this server implements
